@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: chickfila-server-pod
+  labels:
+    tier: backend
+spec:
+  containers:
+    - name: chickfila-server
+      image: koduro/project1-server:1.0.0
+      ports:
+        - containerPort: 3000

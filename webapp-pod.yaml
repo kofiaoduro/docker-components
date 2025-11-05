@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: chickfila-pod
+  labels:
+    app: frontend
+spec:
+  containers:
+    - name: chickfila-webapp
+      image: koduro/project1-client:1.0.0 
+      ports:
+        - containerPort: 5173
